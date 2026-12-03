@@ -103,6 +103,7 @@
     { title: 'LLM + Messenger', desc: 'LLM + Messenger for Scuro Group.', role: 'Fullstack Developer', tech: ['React.js', 'Golang'], thumb: 'public/thumb-llm-messenger.svg' },
     { title: 'Budget Family', desc: 'Household budgeting app with monthly/yearly filters, income/expense tracking, and balance insights.', role: 'Fullstack Developer', tech: ['React.js', 'Golang'], thumb: 'public/thumb-budget-family.svg', live: 'https://budget.medgrup.my.id' },
     { title: 'Din Store', desc: 'Mobile-first e-commerce app for showcasing products, cart flow, and simplified ordering experience.', role: 'Fullstack Developer', tech: ['React.js', 'Golang'], thumb: 'public/thumb-din-store.svg', live: 'https://mobile.medgroup.my.id' },
+    { title: 'Scuro Work — Attendance Mobile App', desc: 'Employee attendance mobile app for Scuro Group with check-in/check-out, location tracking, and shift management.', role: 'Fullstack Developer', tech: ['Flutter', 'Golang'], thumb: 'public/thumb-scuro-work-attendance.svg' },
   ].reverse(); // newest first
 
   const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
